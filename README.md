@@ -122,7 +122,7 @@ These are real jobs Client Diary users asked about. Cotlet lets ChatGPT, Claude 
 
 #### Can ChatGPT or Claude find the clients who have not been back in Client Diary and write a win-back message for each?
 
-Partly. Client Diary's Marketing area has automated win-back and reminders. With Cotlet, your agent reads the clients in your signed-in account, lists those with no visit in 10 weeks and no future booking, with the last service and date, and drafts a message for each. Nothing is sent until you say yes.
+Yes. Client Diary's Marketing area has automated win-back and reminders. With Cotlet, an automation checks weekly in the cloud for clients with no visit in 10 weeks and no future booking, and sends each a message about their last service. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List clients whose last visit was more than 10 weeks ago with no future booking, with last service and date, and draft a win back message for each. Send nothing."
 
@@ -138,7 +138,7 @@ As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it ever
 
 #### Can ChatGPT or Claude take bookings in Client Diary for me?
 
-Partly. With Cotlet, your agent reads the diary in your signed-in Client Diary account, finds free slots and prepares the booking or the message to the client. A booking or a message is written only after you say yes. Nothing changes until you say yes, and payments stay blocked.
+Yes. With Cotlet, your agent reads the diary in your signed-in Client Diary account, finds free slots, books the client in and sends the confirmation. It does not take card payments. Nothing is booked or sent until you say yes. After that it handles approved bookings itself.
 
 Ask your agent: "Find the next three free slots on Thursday for a bridal trial in Client Diary and prepare the booking for Mia K. Do not save it."
 
